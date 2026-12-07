@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phoenix — Оптимизация вашего компьютера</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: #f4f5f7;
+      color: #1f2328;
+      line-height: 1.5;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      padding: 48px 56px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    }
+
+    /* Шапка сайта */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 48px;
+    }
+
+    .logo-text {
+      font-size: 32px;
+      font-weight: 800;
+      color: #D32F2F; /* Наш фирменный красный */
+      letter-spacing: 2px;
+    }
+
+    .header-support {
+      text-align: right;
+      font-size: 16px;
+    }
+
+    .header-support a {
+      color: #0969da;
+      text-decoration: none;
+    }
+
+    .header-support a:hover {
+      text-decoration: underline;
+    }
+
+    /* Расшифровка аббревиатуры */
+    .acronym-block {
+      margin-bottom: 48px;
+      padding: 20px 24px;
+      background-color: #fafafa;
+      border-left: 4px solid #D32F2F;
+      border-radius: 6px;
+    }
+
+    .acronym-title {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .acronym-desc {
+      font-size: 18px;
+      color: #333;
+      word-spacing: 2px;
+    }
+
+    .acronym-desc span {
+      font-weight: 700;
+      color: #D32F2F;
+    }
+
+    /* Основной контент (текст слева + логотип справа) */
+    .main-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      margin-bottom: 56px;
+    }
+
+    .description {
+      flex: 1;
+      font-size: 22px;
+      color: #222;
+    }
+
+    .description p {
+      margin-bottom: 30px;
+    }
+
+    /* Красивая кнопка скачивания */
+    .btn-download {
+      display: inline-block;
+      background-color: #D32F2F;
+      color: white;
+      text-decoration: none;
+      padding: 15px 40px;
+      font-size: 20px;
+      font-weight: bold;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(211, 47, 47, 0.3);
+    }
+
+    .btn-download:hover {
+      background-color: #F44336;
+      box-shadow: 0 6px 20px rgba(211, 47, 47, 0.5);
+      transform: translateY(-3px);
+    }
+
+    .illustration {
+      flex: 0 0 280px;
+      text-align: center;
+    }
+
+    .illustration img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* Нижний блок с контактами */
+    .support-footer {
+      padding-top: 24px;
+      border-top: 1px solid #eaecef;
+      font-size: 16px;
+      color: #555;
+      text-align: center;
+    }
+
+    .support-footer a {
+      color: #D32F2F;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .support-footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* Адаптивность для мобильных устройств */
+    @media (max-width: 768px) {
+      .container {
+        padding: 32px 24px;
+      }
+
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .header-support {
+        text-align: center;
+      }
+
+      .main-content {
+        flex-direction: column-reverse;
+        text-align: center;
+      }
+
+      .illustration {
+        flex: none;
+        width: 220px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Верхняя часть: название слева, контакты справа -->
+    <header>
+      <div class="logo-text">PHOENIX</div>
+      <div class="header-support">
+        Есть вопросы?<br>
+        <a href="mailto:phoenixsupportofficial@gmail.com">phoenixsupportofficial@gmail.com</a>
+      </div>
+    </header>
+
+    <!-- Блок с расшифровкой -->
+    <section class="acronym-block">
+      <div class="acronym-title">Phoenix —</div>
+      <div class="acronym-desc">
+        <span>P</span>c, <span>H</span>elp, <span>O</span>ptimization, <span>E</span>ducation, <span>N</span>avigation, <span>I</span>nspection, e<span>X</span>pertise
+      </div>
+    </section>
+
+    <!-- Центральный блок: описание, кнопка и логотип -->
+    <main class="main-content">
+      <div class="description">
+        <p><strong>Phoenix</strong> — бесплатная программа, созданная для оптимизации вашего компьютера, диагностики и решения проблем.</p>
+        
+        <!-- Кнопка скачивания (ведет на latest релиз) -->
+        <a href="https://github.com/phoenixl-creator/Phoenix/releases/latest" class="btn-download">Скачать бесплатно</a>
+      </div>
+      <div class="illustration">
+        <!-- Наш файл называется phoenix.png -->
+        <img src="phoenix.png" alt="Логотип Phoenix">
+      </div>
+    </main>
+
+    <!-- Нижний блок -->
+    <footer class="support-footer">
+      <p>© 2026 Команда PHOENIX. Сделано с любовью к технике 🇷🇺</p>
+    </footer>
+  </div>
+
+</body>
+</html>
